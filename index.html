@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061014">
+  <meta name="description" content="Abyssal Archive 深淵觀測站：認識鮟鱇魚、毒蛇魚與管眼魚，探索深海生物的生存適應。">
+  <title>ABYSSAL ARCHIVE｜深淵觀測站</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html" aria-label="深淵觀測站首頁"><span class="brand-mark">09</span><span class="brand-name">ABYSSAL ARCHIVE<small>深淵觀測站 / FIELD NOTES</small></span></a>
+      <button class="menu-toggle" type="button" aria-label="開啟導覽選單" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="主要導覽">
+        <a class="active" href="index.html">00 / 首頁</a>
+        <a href="anglerfish.html">01 / 鮟鱇魚</a>
+        <a href="viperfish.html">02 / 毒蛇魚</a>
+        <a href="barreleye.html">03 / 管眼魚</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero">
+      <div class="hero-copy">
+        <div class="kicker">DEEP SEA OBSERVATION LOG · 2026</div>
+        <h1 class="display">THE<br>ABYSS<br><span>IS ALIVE.</span></h1>
+        <p class="lead">歡迎進入深海觀測站。當陽光消失，海洋並沒有沉睡——奇異的光、透明的身體，以及不合常理的外貌，都是生物為了生存演化出的答案。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#specimens">進入標本檔案 <span>↘</span></a>
+          <a class="btn btn-ghost" href="#depth">啟動深度掃描</a>
+        </div>
+        <div class="hero-bottom" style="margin-top:48px">
+          <span>STATION 09 / PACIFIC OCEAN</span>
+          <span class="scroll-cue">SCROLL TO DESCEND</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="鮟鱇魚風格的原創深海生物插畫">
+        <div class="float-tag">SPECIMEN_001<strong>UNKNOWN SIGNAL</strong></div>
+        <img class="homepage-fish" src="assets/anglerfish.webp" alt="鮟鱇魚插畫：深海中帶有發光誘餌與尖牙的魚" loading="eager"><svg class="scan-overlay" viewBox="0 0 500 400" aria-hidden="true"><circle class="scan-ring" cx="250" cy="200" r="165"/><circle class="scan-ring" cx="250" cy="200" r="165"/><circle class="scan-ring" cx="250" cy="200" r="165"/><path class="scan-line" d="M20 200H480M250 20V380"/></svg>
+        <div class="hero-stamp">DO NOT FOLLOW THE LIGHT</div>
+      </div>
+    </section>
+
+    <div class="container signal-band"><span><i class="signal-dot"></i> LIVE FEED / SIGNAL DETECTED</span><span>DEPTH: 0000 M → 4000 M</span><span>STATUS: EXPLORING</span></div>
+
+    <section class="section" id="specimens">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div><div class="eyebrow">01 / SPECIMEN INDEX</div><h2>三份來自黑暗的<br>生命檔案</h2></div>
+          <p>牠們不是怪物，而是適應極端環境的深海居民。點選檔案，查看外型背後的生存機制。</p>
+        </div>
+        <div class="creature-grid">
+          <a class="creature-card reveal" href="anglerfish.html">
+            <div class="card-art">
+              <img src="assets/anglerfish.webp" alt="鮟鱇魚插畫" loading="lazy">
+            </div>
+            <div class="card-content"><span class="card-index">SPECIMEN 001 / LURE</span><h3>鮟鱇魚</h3><span class="latin">Deep-sea anglerfish</span><p>頭頂的發光誘餌像一盞小燈，卻可能是獵物靠近的最後訊號。</p><div class="card-link"><span>OPEN FIELD FILE</span><span>↗</span></div></div>
+          </a>
+          <a class="creature-card reveal" href="viperfish.html">
+            <div class="card-art">
+              <img src="assets/viperfish.webp" alt="毒蛇魚插畫" loading="lazy">
+            </div>
+            <div class="card-content"><span class="card-index">SPECIMEN 002 / FANG</span><h3>毒蛇魚</h3><span class="latin">Viperfish · Chauliodus</span><p>不成比例的長牙、可張開的大嘴，以及沿身體排列的發光器官。</p><div class="card-link"><span>OPEN FIELD FILE</span><span>↗</span></div></div>
+          </a>
+          <a class="creature-card reveal" href="barreleye.html">
+            <div class="card-art">
+              <img src="assets/barreleye.webp" alt="管眼魚插畫" loading="lazy">
+            </div>
+            <div class="card-content"><span class="card-index">SPECIMEN 003 / TRANSPARENCY</span><h3>管眼魚</h3><span class="latin">Barreleye · Macropinna microstoma</span><p>透明的頭部像一座玻璃穹頂，綠色管狀眼睛能在其中轉動。</p><div class="card-link"><span>OPEN FIELD FILE</span><span>↗</span></div></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="depth">
+      <div class="container">
+        <div class="depth-panel reveal">
+          <div><div class="eyebrow">02 / DEPTH SCANNER</div><h2>往下潛，<br>光線逐漸失效。</h2><p>拖動深度控制器，查看不同海層的環境變化與可能遇見的居民。深度帶為概略分區，實際分布會因物種與海域而異。</p></div>
+          <div class="depth-console">
+            <div class="depth-readout"><span class="depth-number" id="depth-number">800 m</span><span class="depth-zone" id="depth-zone">TWILIGHT ZONE</span></div>
+            <input class="depth-range" id="depth-slider" type="range" min="0" max="4000" step="50" value="800" aria-label="選擇海洋深度">
+            <div class="depth-track"></div>
+            <div class="depth-markers"><span>0 M</span><span>200 M</span><span>1,000 M</span><span>2,000 M</span><span>4,000 M</span></div>
+            <div class="depth-note" id="depth-note" aria-live="polite">光線逐漸衰弱，環境開始轉暗。</div>
+            <div class="depth-sighting" id="depth-sightings" aria-live="polite"><span class="sighting">BARRELEYE</span><span class="sighting">VIPERFISH</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container closing-grid">
+        <div class="reveal"><div class="eyebrow">03 / RESEARCH NOTE</div><h2 style="font-size:clamp(30px,4vw,48px);line-height:1.1;letter-spacing:-.05em;margin:12px 0">恐怖，是人類<br>對陌生的想像。</h2></div>
+        <div class="reveal"><p class="lead" style="font-size:14px">深海生物的特殊外型並不是為了嚇人，而是長期演化下的生存解法：誘餌協助捕食、發光器官協助隱蔽或溝通，特殊眼睛則讓牠們在微弱光線中辨認環境。</p><p class="muted" style="font-size:11px">本網站為深海生物知識介紹與視覺設計練習；插畫為本專案視覺參考圖，搭配深海生物知識介紹。</p><a class="btn btn-ghost" href="anglerfish.html">從第一份檔案開始 ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-inner"><div><div class="footer-title">ABYSSAL ARCHIVE</div><p>深淵觀測站｜以知識為線索，記錄那些生活在光線之外的生命。</p></div><div class="footer-meta">FIELD STATION 09<br>DEEP OCEAN / TAIWAN<br>© 2026 ABYSSAL ARCHIVE</div></div></footer>
+</body>
+</html>
